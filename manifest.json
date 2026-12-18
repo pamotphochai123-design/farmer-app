@@ -1,20 +1,24 @@
 {
-  "name": "แอปเกษตรกร",
-  "display": "standalone",{
-  "description": "An agricultural management and farming support application for modern farmers.",
+  "name": "FARMER",
+  "short_name": "FARMER",
+  "description": "แอปพลิเคชันผู้ช่วยจัดการฟาร์มและการเกษตรอัจฉริยะสำหรับเกษตรกร",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e7d32",
   "icons": [
     {
-      "src": "/icons/icon-192x192.png",
+      "src": "./icon-192x192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "/icons/icon-512x512.png",
+      "src": "./icon-512x512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
-}
-
 }
 
