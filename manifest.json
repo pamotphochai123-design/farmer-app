@@ -1,5 +1,20 @@
 {
   "name": "แอปเกษตรกร",
-  "display": "standalone"
+  "display": "standalone",{
+  "description": "An agricultural management and farming support application for modern farmers.",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
+
 }
 
